@@ -12,9 +12,7 @@ function App() {
         <h1 className="text-6xl font-bold text-[#3B82F6] tracking-tight">
           Sapphire
         </h1>
-        <p className="mt-4 text-lg text-gray-400 font-light">
-          Your mind, crystallized
-        </p>
+       
       </div>
     </div>
   )
